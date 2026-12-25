@@ -4,7 +4,7 @@
   <a href="https://dfacm.xyz/training"><b>开始训练</b></a>　·　<a href="https://dfacm.xyz/calendar"><b>找比赛</b></a>　·　<a href="https://github.com/DFACM-Labs/dfacm-oj/blob/main/docs/ai-practice.md"><b>做个 AI 项目</b></a>　·　<a href="https://dfacm.xyz/wellbeing"><b>休息一下</b></a>
 </p>
 
-**DFACM Labs** 是 [d&f 算法网](https://dfacm.xyz/) 的开源社区，由 [@11suixing11](https://github.com/11suixing11) 发起。我们把日常集训和办赛时用到的工具开放出来，方便其他队伍在自己的 HydroOJ 上搭建训练站。
+**DFACM Labs** 是 [d&f 算法网](https://dfacm.xyz/) 的开源社区，由 [@11suixing11](https://github.com/11suixing11) 发起。我们开源了集训和办赛时用到的工具。你可以直接来练题，也可以用这些插件搭建自己的 HydroOJ 训练站。
 
 ## 开源项目
 
