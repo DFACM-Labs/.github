@@ -1,24 +1,24 @@
 <p align="center">
-  <a href="https://dfacm.xyz/"><picture><source media="(max-width: 760px)"
+  <a href="https://dfacm.xyz/"><picture><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/campus-sm.webp"><img width="100%"
     src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/campus.webp" alt="DFACM Labs · d&amp;f 算法网，算法竞赛与 AI 实践"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://dfacm.xyz/training"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-train-sm-night.webp"><source media="(max-width: 760px)"
+  <a href="https://dfacm.xyz/training"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-train-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-train-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-train-night.webp"><img width="25%"
-    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-train.webp" alt="开始训练"></picture></a><a href="https://dfacm.xyz/calendar"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-contests-sm-night.webp"><source media="(max-width: 760px)"
+    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-train.webp" alt="开始训练"></picture></a><a href="https://dfacm.xyz/calendar"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-contests-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-contests-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-contests-night.webp"><img width="25%"
-    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-contests.webp" alt="查找比赛"></picture></a><a href="https://github.com/DFACM-Labs/dfacm-oj/blob/main/docs/ai-practice.md"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-ai-sm-night.webp"><source media="(max-width: 760px)"
+    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-contests.webp" alt="查找比赛"></picture></a><a href="https://github.com/DFACM-Labs/dfacm-oj/blob/main/docs/ai-practice.md"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-ai-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-ai-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-ai-night.webp"><img width="25%"
-    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-ai.webp" alt="AI 实践"></picture></a><a href="https://dfacm.xyz/wellbeing"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-rest-sm-night.webp"><source media="(max-width: 760px)"
+    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-ai.webp" alt="AI 实践"></picture></a><a href="https://dfacm.xyz/wellbeing"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-rest-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-rest-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-rest-night.webp"><img width="25%"
     src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-rest.webp" alt="休息一下"></picture></a>
@@ -27,32 +27,32 @@
 ## 开源项目
 
 <p align="center">
-  <a href="https://github.com/DFACM-Labs/dfacm-oj"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-oj-sm-night.webp"><source media="(max-width: 760px)"
+  <a href="https://github.com/DFACM-Labs/dfacm-oj"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-oj-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-oj-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-oj-night.webp"><img width="100%"
     src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-oj.webp" alt="算法训练站 · dfacm-oj · 按专题练题，提交代码，回顾错题。仓库里有 HydroOJ 插件、主题和部署脚本。"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DFACM-Labs/dfacm-calendar"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-calendar-sm-night.webp"><source media="(max-width: 760px)"
+  <a href="https://github.com/DFACM-Labs/dfacm-calendar"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-calendar-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-calendar-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-calendar-night.webp"><img width="50%"
-    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-calendar.webp" alt="赛事日历 · dfacm-calendar · 筛选算法赛、AI 竞赛和黑客松，用 ICS 或 RSS 订阅赛程。"></picture></a><a href="https://github.com/DFACM-Labs/dfacm-wellbeing"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-wellbeing-sm-night.webp"><source media="(max-width: 760px)"
+    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-calendar.webp" alt="赛事日历 · dfacm-calendar · 筛选算法赛、AI 竞赛和黑客松，用 ICS 或 RSS 订阅赛程。"></picture></a><a href="https://github.com/DFACM-Labs/dfacm-wellbeing"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-wellbeing-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-wellbeing-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-wellbeing-night.webp"><img width="50%"
     src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-wellbeing.webp" alt="选手休息站 · dfacm-wellbeing · 听环境声，做呼吸练习，休息后回到刚才的题目。"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DFACM-Labs/hydro-oj-broadcast"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-broadcast-sm-night.webp"><source media="(max-width: 760px)"
+  <a href="https://github.com/DFACM-Labs/hydro-oj-broadcast"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-broadcast-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-broadcast-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-broadcast-night.webp"><img width="50%"
-    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-broadcast.webp" alt="群聊播报 · hydro-oj-broadcast · 在 QQ 群播报首次 AC、每日榜单和赛后战报，支持 Docker 部署。"></picture></a><a href="https://github.com/DFACM-Labs/hydro-ai-watch"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-watch-sm-night.webp"><source media="(max-width: 760px)"
+    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-broadcast.webp" alt="群聊播报 · hydro-oj-broadcast · 在 QQ 群播报首次 AC、每日榜单和赛后战报，支持 Docker 部署。"></picture></a><a href="https://github.com/DFACM-Labs/hydro-ai-watch"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-watch-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-watch-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-watch-night.webp"><img width="50%"
     src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/repo-watch.webp" alt="提交复核 · hydro-ai-watch · 对照提交记录和相似代码，由管理员复核，不自动处罚。"></picture></a>

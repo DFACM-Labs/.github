@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://dfacm.xyz/"><picture><source media="(max-width: 760px)"
+  <a href="https://dfacm.xyz/"><picture><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/campus-sm.webp"><img width="100%"
     src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/campus.webp" alt="DFACM Labs · d&amp;f 算法网，算法竞赛与 AI 实践"></picture></a>
 </p>
@@ -7,20 +7,20 @@
 **[DFACM Labs](https://github.com/DFACM-Labs)** 是 [d&f 算法网](https://dfacm.xyz/) 的开源社区，由 [@11suixing11](https://github.com/11suixing11) 发起。这里整理了算法集训、参赛和办赛用到的工具。
 
 <p align="center">
-  <a href="https://dfacm.xyz/training"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-train-sm-night.webp"><source media="(max-width: 760px)"
+  <a href="https://dfacm.xyz/training"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-train-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-train-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-train-night.webp"><img width="25%"
-    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-train.webp" alt="开始训练"></picture></a><a href="https://dfacm.xyz/calendar"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-contests-sm-night.webp"><source media="(max-width: 760px)"
+    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-train.webp" alt="开始训练"></picture></a><a href="https://dfacm.xyz/calendar"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-contests-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-contests-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-contests-night.webp"><img width="25%"
-    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-contests.webp" alt="查找比赛"></picture></a><a href="https://github.com/DFACM-Labs/dfacm-oj/blob/main/docs/ai-practice.md"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-ai-sm-night.webp"><source media="(max-width: 760px)"
+    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-contests.webp" alt="查找比赛"></picture></a><a href="https://github.com/DFACM-Labs/dfacm-oj/blob/main/docs/ai-practice.md"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-ai-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-ai-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-ai-night.webp"><img width="25%"
-    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-ai.webp" alt="AI 实践"></picture></a><a href="https://dfacm.xyz/wellbeing"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-rest-sm-night.webp"><source media="(max-width: 760px)"
+    src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-ai.webp" alt="AI 实践"></picture></a><a href="https://dfacm.xyz/wellbeing"><picture><source media="(max-width: 922px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-rest-sm-night.webp"><source media="(max-width: 922px)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-rest-sm.webp"><source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-rest-night.webp"><img width="25%"
     src="https://raw.githubusercontent.com/DFACM-Labs/.github/main/profile/assets/spring/go-rest.webp" alt="休息一下"></picture></a>
